@@ -10,20 +10,17 @@ I build with **TypeScript**, **Next.js**, **React**, and **Vite**, and I'm curre
 - **State:** Zustand
 - **Backend (learning):** Flask, PostgreSQL
 - **Data / ML (learning):** Python
-- **Tools:** Git, GitHub Actions, Arch Linux (Hyprland/Omarchy)
+- **Tools:** Git, GitHub Actions,
 
 ## 📌 A few things I've built
 
 - [**OnlineExamSystem**](https://github.com/limbuamardeep/OnlineExamSystem) — an online exam platform built in TypeScript
 - [**social_insight_engine**](https://github.com/limbuamardeep/social_insight_engine) — a Python project for social data analysis
-- [**zustand-with-pwa-practise**](https://github.com/limbuamardeep/zustand-with-pwa-practise) — learning Zustand, PWAs, and service workers
 
 ## 🌱 Currently learning
 
-- Full-stack fundamentals and TypeScript deep dives (Frontend Masters)
-- CS50x — working through algorithms and problem sets
+- Full-stack fundamentals and TypeScript deep dives
 - Architecture patterns: Feature Slice Design, micro frontends, microservices
-- Networking fundamentals with Wireshark
 
 ## 📫 Find me
 
