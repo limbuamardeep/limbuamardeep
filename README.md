@@ -2,6 +2,8 @@
 
 Junior Developer focused on frontend, growing into full-stack and AI/ML.
 
+🌐 [amardeeplimbu.com.np](https://amardeeplimbu.com.np)
+
 ## 📌 Featured projects
 
 - [**secure-vault**](https://github.com/limbuamardeep/secure-vault): A password manager with URL phishing detection. Next.js/TypeScript frontend and Flask API, with JWT authentication and server-side AES-GCM encryption using per-user keys.
@@ -11,18 +13,18 @@ Junior Developer focused on frontend, growing into full-stack and AI/ML.
 
 ## 🔧 Tech stack
 
-- **Frontend:** React, Next.js, TypeScript, Vite, Tailwind CSS, TanStack Router/Start
-- **State management:** Zustand
-- **Backend (learning):** Flask, PostgreSQL
-- **Data/ML (learning):** Python
-- **Tools:** Git
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Backend & APIs:** Python, Flask, FastAPI, REST API integration, JWT, AES-GCM, Scrypt
+- **Database:** PostgreSQL
+- **AI & machine learning:** scikit-learn, Random forest, Logistic regression, LLM tool calling
 
 ## 🌱 Currently learning
 
-- Full-stack fundamentals and deeper TypeScript
-- Architecture: Feature-Sliced Design, micro frontends, microservices
+- Full-stack development, from the interface to the API
+- Cybersecurity
 
 ## 📫 Find me
 
+- [Portfolio](https://amardeeplimbu.com.np)
 - [LinkedIn](https://www.linkedin.com/in/amardeep-limbu-b56b3b369)
 - [GitHub](https://github.com/limbuamardeep)
